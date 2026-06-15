@@ -3,7 +3,8 @@
 This repository contains the MATLAB codes and simulation data accompanying the manuscript:
 
 > **Energetic Variational Formulation for Electrohydrodynamics of Surfactant-Laden Droplets**
-> Jian-Guo Liu and Hangjie Ji
+> 
+> by Jian-Guo Liu and Hangjie Ji
 
 The repository provides the numerical implementation of the proposed energetic variational formulation and reproduces the simulation results presented in the manuscript.
 
