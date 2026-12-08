@@ -47,7 +47,7 @@ Fig2
 An optional argument overrides the final time of every simulation:
 
 ```matlab
-run_all_figures(0.002)
+run_all_figures(0.5)
 ```
 
 ## Parameters and outputs
