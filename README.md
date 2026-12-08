@@ -32,7 +32,11 @@ The default output directories are:
 | 5 | `graph/Fig5.m` |`graph/data/Fig5` |
 
 Figure 4b reads the results of Figures 3 and 4a, which the root driver
-computes first. To run a single case, change to its solver directory and
+computes first. 
+
+
+Alternatively, each figure can be generated individually by executing the corresponding script (`Fig2.m`, ..., `Fig5.m`).
+To run a single case, change to its solver directory and
 run its figure script. For example:
 
 ```matlab
@@ -56,5 +60,3 @@ parameters are defined in `graph/system_param.m`.
 
 The graph directory includes algebraic checks of conservative ALE
 surfactant transport. 
-
-Alternatively, each figure can be generated individually by executing the corresponding script (`Fig2.m`, ..., `Fig5.m`).
