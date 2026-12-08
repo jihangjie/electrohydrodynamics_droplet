@@ -24,7 +24,7 @@ run_all_figures
 The default output directories are:
 
 | Figure | Script | Output directory |
-|---|---|---:|---|
+|---|---|---|
 | 2 | `graph/Fig2.m` | `graph/data/Fig2` |
 | 3 | `graph/Fig3.m` | `graph/data/Fig3` |
 | 4a | `graph/Fig4a.m` | `graph/data/Fig4a` |
